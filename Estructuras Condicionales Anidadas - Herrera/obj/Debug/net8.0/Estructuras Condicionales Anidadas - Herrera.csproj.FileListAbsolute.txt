@@ -1,0 +1,14 @@
+C:\Users\Kurikoko\source\repos\Estructuras Condicionales Anidadas - Herrera\Estructuras Condicionales Anidadas - Herrera\bin\Debug\net8.0\Estructuras Condicionales Anidadas - Herrera.exe
+C:\Users\Kurikoko\source\repos\Estructuras Condicionales Anidadas - Herrera\Estructuras Condicionales Anidadas - Herrera\bin\Debug\net8.0\Estructuras Condicionales Anidadas - Herrera.deps.json
+C:\Users\Kurikoko\source\repos\Estructuras Condicionales Anidadas - Herrera\Estructuras Condicionales Anidadas - Herrera\bin\Debug\net8.0\Estructuras Condicionales Anidadas - Herrera.runtimeconfig.json
+C:\Users\Kurikoko\source\repos\Estructuras Condicionales Anidadas - Herrera\Estructuras Condicionales Anidadas - Herrera\bin\Debug\net8.0\Estructuras Condicionales Anidadas - Herrera.dll
+C:\Users\Kurikoko\source\repos\Estructuras Condicionales Anidadas - Herrera\Estructuras Condicionales Anidadas - Herrera\bin\Debug\net8.0\Estructuras Condicionales Anidadas - Herrera.pdb
+C:\Users\Kurikoko\source\repos\Estructuras Condicionales Anidadas - Herrera\Estructuras Condicionales Anidadas - Herrera\obj\Debug\net8.0\Estructuras Condicionales Anidadas - Herrera.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Kurikoko\source\repos\Estructuras Condicionales Anidadas - Herrera\Estructuras Condicionales Anidadas - Herrera\obj\Debug\net8.0\Estructuras Condicionales Anidadas - Herrera.AssemblyInfoInputs.cache
+C:\Users\Kurikoko\source\repos\Estructuras Condicionales Anidadas - Herrera\Estructuras Condicionales Anidadas - Herrera\obj\Debug\net8.0\Estructuras Condicionales Anidadas - Herrera.AssemblyInfo.cs
+C:\Users\Kurikoko\source\repos\Estructuras Condicionales Anidadas - Herrera\Estructuras Condicionales Anidadas - Herrera\obj\Debug\net8.0\Estructuras Condicionales Anidadas - Herrera.csproj.CoreCompileInputs.cache
+C:\Users\Kurikoko\source\repos\Estructuras Condicionales Anidadas - Herrera\Estructuras Condicionales Anidadas - Herrera\obj\Debug\net8.0\Estructuras Condicionales Anidadas - Herrera.dll
+C:\Users\Kurikoko\source\repos\Estructuras Condicionales Anidadas - Herrera\Estructuras Condicionales Anidadas - Herrera\obj\Debug\net8.0\refint\Estructuras Condicionales Anidadas - Herrera.dll
+C:\Users\Kurikoko\source\repos\Estructuras Condicionales Anidadas - Herrera\Estructuras Condicionales Anidadas - Herrera\obj\Debug\net8.0\Estructuras Condicionales Anidadas - Herrera.pdb
+C:\Users\Kurikoko\source\repos\Estructuras Condicionales Anidadas - Herrera\Estructuras Condicionales Anidadas - Herrera\obj\Debug\net8.0\Estructuras Condicionales Anidadas - Herrera.genruntimeconfig.cache
+C:\Users\Kurikoko\source\repos\Estructuras Condicionales Anidadas - Herrera\Estructuras Condicionales Anidadas - Herrera\obj\Debug\net8.0\ref\Estructuras Condicionales Anidadas - Herrera.dll
